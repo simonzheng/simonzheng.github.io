@@ -1,6 +1,6 @@
 # Site settings
 title: Simon Zheng
-description: 'Simon is from New York City and graduated from Stanford University with a BS/MS in Computer Science. He lives in New York City and works as a software engineer. He is passionate about languages, fitness, philanthropy, and technology and his goal is to use his skills make a difference in the world.'
+description: 'Simon grew up in New York City and graduated from Stanford University with a B.S. in Computer Science (Biocomputation track) and an M.S. in Computer Science. He lives in San Francisco and works as a software engineer and founder. He is passionate about languages, fitness, philanthropy, and technology, and his goal is to use his skills to make a difference in the world.'
 url: 'https://simonzheng.com'
 baseurl: '/'
 google_analytics: 'UA-113952576-1'
@@ -8,7 +8,7 @@ disqus_shortname: 'simonzheng'
 
 author:
   name: 'Simon Zheng'
-  email: simonjzheng@gmail.com
+#  email: hidden 2026-12-05 to keep a personal Gmail off the public page (people-finder sites scrape it)
 #  twitter_username: ximonsin
 #  facebook_username: ninjah
   github_username:  simonzheng
